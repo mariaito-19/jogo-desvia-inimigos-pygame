@@ -1,18 +1,21 @@
-![Desvie dos Inimigos](assets/banner.svg)
+<div align="center">
 
-# Desvie dos Inimigos
+<img src="assets/portfolio-banner.svg" width="100%" alt="Desvie dos Inimigos — Jogo de sobrevivência em Python" />
 
-<p>
-  <img src="https://img.shields.io/badge/Python-101827?style=for-the-badge&amp;labelColor=080c16&amp;color=173865" alt="Python" />
-  <img src="https://img.shields.io/badge/pygame--ce-101827?style=for-the-badge&amp;labelColor=080c16&amp;color=173865" alt="pygame-ce" />
-</p>
+<img src="https://img.shields.io/badge/Projeto-COTUCA-53658F?style=for-the-badge" alt="Projeto acadêmico"/>
+
+<img src="https://skillicons.dev/icons?i=py" alt="Python · pygame-ce"/>
+
+</div>
+
+## Visão geral
 
 Exercício de jogo em Python: movimente o jogador, desvie dos inimigos e preserve suas três vidas.
 
 ## Controles
 
 | Tecla | Ação |
-|---|---|
+| --- | --- |
 | Setas | Movimentar o jogador |
 | Escape ou X | Encerrar o jogo |
 
@@ -20,12 +23,21 @@ Exercício de jogo em Python: movimente o jogador, desvie dos inimigos e preserv
 
 Classes de sprites, grupos, eventos, atualização por quadro e detecção de colisões.
 
-## Como executar e limitações
+## Como executar
 
-Instale `pygame-ce` com `python -m pip install pygame-ce` e execute `python Tpygame.py`. O arquivo `eu ft.jpeg` não foi enviado e é obrigatório no código atual: sem ele o jogo interrompe a execução. Escape ou X encerram o jogo.
+```bash
+python -m pip install pygame-ce
+python Tpygame.py
+```
 
-Código preservado conforme o arquivo enviado.
+## Limitação conhecida
+
+O arquivo `eu ft.jpeg` é obrigatório no código atual e não foi incluído. Sem ele, o jogo interrompe a execução. É necessário disponibilizar esse recurso antes de jogar. Código original preservado.
 
 ---
 
-<p align="center"><a href="https://github.com/mariaito-19">← Voltar ao perfil</a> · <b>Maria Fernanda Ito</b> · Aprendizado em prática</p>
+<div align="center">
+
+[← Voltar ao portfólio](https://github.com/mariaito-19) · [Currículos](https://github.com/mariaito-19/curriculo)
+
+</div>
