@@ -34,6 +34,10 @@ python Tpygame.py
 
 O arquivo `eu ft.jpeg` é obrigatório no código atual e não foi incluído. Sem ele, o jogo interrompe a execução. É necessário disponibilizar esse recurso antes de jogar. Código original preservado.
 
+## Créditos
+
+Maria Fernanda Ito, com colaboração de Thiago.
+
 ---
 
 <div align="center">
