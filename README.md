@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/portfolio-banner.svg" width="100%" alt="Desvie dos Inimigos — Jogo de sobrevivência em Python" />
+<img src="assets/project-showcase.svg" width="100%" alt="Desvie dos Inimigos — Jogo de sobrevivência em Python" />
 
 <img src="https://img.shields.io/badge/Projeto-COTUCA-53658F?style=for-the-badge" alt="Projeto acadêmico"/>
 
@@ -8,7 +8,7 @@
 
 </div>
 
-## Visão geral
+## ✦ Sobre o projeto
 
 Exercício de jogo em Python: movimente o jogador, desvie dos inimigos e preserve suas três vidas.
 
@@ -23,7 +23,7 @@ Exercício de jogo em Python: movimente o jogador, desvie dos inimigos e preserv
 
 Classes de sprites, grupos, eventos, atualização por quadro e detecção de colisões.
 
-## Como executar
+## ✦ Como executar
 
 ```bash
 python -m pip install pygame-ce
